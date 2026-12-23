@@ -23,7 +23,9 @@ Claude Code 默认写入：
 本工具默认扫描全局目录，并允许你通过「添加扫描目录」把任意工作区的隔离目录加进来。
 
 ## 预览
-![alt text](image.png)
+
+![Claude Code 会话管理器主界面](image-1.png)
+
 ## 功能
 
 ### 列表
