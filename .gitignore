@@ -1,0 +1,16 @@
+# 构建产物
+bin/
+obj/
+dist/
+
+# 本地 Claude Code 配置、会话记录与隔离工作区（含令牌、机器 ID、命令历史等隐私数据）
+.myclaude_config/
+.claude/
+*.key
+
+# 日志与编辑器文件
+*.log
+*.suo
+*.user
+.vs/
+session-manager.json*
